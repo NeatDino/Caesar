@@ -505,7 +505,7 @@
       { rootMargin: "-30% 0px -60% 0px", threshold: 0 }
     );
 
-    ["werkzeug", "prinzip", "mathematik", "bewertung", "knacken", "geschichte", "glossar", "projekt"].forEach((id) => {
+    ["werkzeug", "prinzip", "mathematik", "bewertung", "knacken", "geschichte", "glossar"].forEach((id) => {
       const section = document.getElementById(id);
       if (section) sectionObserver.observe(section);
     });

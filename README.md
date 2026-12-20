@@ -21,7 +21,6 @@ python3 -m http.server 8000
 5. **Knacken** – Brute-Force-Codeknacker mit allen 25 Schlüsseln und ein Abschnitt zur Häufigkeitsanalyse inklusive Balkendiagramm zur deutschen Buchstabenhäufigkeit.
 6. **Geschichte** – Sueton-Zitat, Hintergründe und eine Zeitleiste von Caesar bis AES.
 7. **Glossar** – zehn zentrale Begriffe der Kryptografie, kurz erklärt. Gepunktet unterstrichene Begriffe im Text öffnen die passende Definition als Pop-up.
-8. **Schulprojekt** – Erklärung der Umsetzung, Lernziele und Quellen zum Weiterlesen.
 
 ## Funktionen
 
@@ -31,7 +30,7 @@ python3 -m http.server 8000
 - **Beispiele:** Lateinischer Klassiker, deutscher Beispielsatz und ein Beispiel-Geheimtext.
 - **Buchstaben-Zuordnung:** Zeigt für alle 26 Buchstaben, wie verschoben wird – passend zum aktuellen Modus.
 - **Codeknacker:** Probiert alle 25 Schlüssel gleichzeitig aus. Ein Klick auf eine Zeile übernimmt den Schlüssel und entschlüsselt den Text.
-- **Lerninhalte:** Erklärtexte, Formeln, Tabellen, Zeitleiste, Häufigkeitsdiagramm, Glossar und Quellen – passend für ein Schulprojekt.
+- **Lerninhalte:** Erklärtexte, Formeln, Tabellen, Zeitleiste, Häufigkeitsdiagramm und Glossar – passend für ein Schulprojekt.
 - **Responsive Design:** Eigene mobile Navigation, gestapelte Bedienelemente, horizontal scrollbare Vergleichstabelle und angepasste Schriftgrößen.
 - **Barrierefreiheit:** Skip-Link, Fokus-Stile, beschriftete Bedienelemente, `aria-pressed`, `aria-current`, Statusmeldungen für Screenreader und Unterstützung für `prefers-reduced-motion`.
 
