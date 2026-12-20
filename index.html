@@ -29,9 +29,9 @@
 
       <nav class="site-nav" id="siteNav" aria-label="Hauptnavigation">
         <a href="#werkzeug">Werkzeug</a>
+        <a href="#knacken">25 Möglichkeiten</a>
         <a href="#prinzip">Prinzip</a>
         <a href="#mathematik">Mathematik</a>
-        <a href="#knacken">Knacken</a>
         <a href="#geschichte">Geschichte</a>
       </nav>
 
@@ -116,18 +116,19 @@
       <p>Gepunktet unterstrichene Begriffe öffnen eine Definition aus dem Glossar.</p>
       <ul>
         <li><a href="#werkzeug">Werkzeug</a></li>
+        <li><a href="#knacken">25 Möglichkeiten</a></li>
         <li><a href="#prinzip">Prinzip</a></li>
         <li><a href="#uebung">Übung</a></li>
         <li><a href="#mathematik">Mathematik</a></li>
         <li><a href="#bewertung">Bewertung</a></li>
-        <li><a href="#knacken">Knacken</a></li>
+        <li><a href="#haeufigkeitsanalyse">Häufigkeitsanalyse</a></li>
         <li><a href="#geschichte">Geschichte</a></li>
         <li><a href="#glossar">Glossar</a></li>
         <li><a href="#projekt">Projekt &amp; Quellen</a></li>
       </ul>
     </nav>
 
-    <section class="section container" id="werkzeug" aria-labelledby="toolTitle">
+    <section class="section container tool-section" id="werkzeug" aria-labelledby="toolTitle">
       <div class="section-head">
         <div>
           <p class="eyebrow">Das Werkzeug</p>
@@ -222,6 +223,28 @@
           </div>
           <div class="alphabet-map" id="alphabetMap" role="img" aria-label="Buchstaben-Zuordnung"></div>
         </div>
+      </div>
+    </section>
+
+    <section class="section container tool-results" id="knacken" aria-labelledby="crackTitle">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow">Codeknacker</p>
+          <h2 id="crackTitle">Alle 25 <em>Möglichkeiten.</em></h2>
+        </div>
+        <div class="section-side">
+          <p>Jede Zeile zeigt deinen Text, entschlüsselt mit einem anderen Schlüssel. Klicke die Variante an, die Sinn ergibt.</p>
+          <button class="btn btn-outline" id="sampleCipherBtn" type="button">Beispiel-Geheimtext laden</button>
+        </div>
+      </div>
+
+      <div class="brute-card">
+        <div class="brute-head">
+          <span class="brute-title"><i aria-hidden="true"></i> Entschlüsselungsversuche</span>
+          <span class="brute-hint">Zeile anklicken, um den Schlüssel zu übernehmen</span>
+        </div>
+        <div class="brute-list" id="bruteList"></div>
+        <p class="brute-more" aria-hidden="true">Scrollen für weitere Schlüssel</p>
       </div>
     </section>
 
@@ -468,31 +491,11 @@
       </div>
     </section>
 
-    <section class="section container" id="knacken" aria-labelledby="crackTitle">
-      <div class="section-head section-head-row">
-        <div>
-          <p class="eyebrow">Codeknacker</p>
-          <h2 id="crackTitle">Alle 25 <em>Möglichkeiten.</em></h2>
-        </div>
-        <div class="section-side">
-          <p>Jede Zeile zeigt deinen Text, entschlüsselt mit einem anderen Schlüssel. Klicke die Variante an, die Sinn ergibt.</p>
-          <button class="btn btn-outline" id="sampleCipherBtn" type="button">Beispiel-Geheimtext laden</button>
-        </div>
-      </div>
-
-      <div class="brute-card">
-        <div class="brute-head">
-          <span class="brute-title"><i aria-hidden="true"></i> Entschlüsselungsversuche</span>
-          <span class="brute-hint">Zeile anklicken, um den Schlüssel zu übernehmen</span>
-        </div>
-        <div class="brute-list" id="bruteList"></div>
-        <p class="brute-more" aria-hidden="true">Scrollen für weitere Schlüssel</p>
-      </div>
-
-      <div class="analysis-block" aria-labelledby="analysisTitle">
+    <section class="section container" id="haeufigkeitsanalyse" aria-labelledby="analysisTitle">
+      <div class="analysis-block">
         <div class="analysis-copy">
           <p class="eyebrow">Kryptoanalyse</p>
-          <h3 id="analysisTitle">Der häufigste Buchstabe verrät den Schlüssel.</h3>
+          <h2 id="analysisTitle">Der häufigste Buchstabe verrät den Schlüssel.</h2>
           <p>
             Die Caesar-Chiffre verändert nicht, wie oft ein Buchstabe vorkommt – sie verändert nur,
             wie er aussieht. In deutschen Texten ist <strong>E</strong> mit Abstand am häufigsten,
@@ -536,7 +539,6 @@
           <p class="frequency-note">Ungefähre Werte für deutsche Texte ohne Leerzeichen und Satzzeichen. Je nach Textkorpus können die Werte abweichen.</p>
         </div>
       </div>
-
     </section>
 
     <section class="section container" id="geschichte" aria-labelledby="historyTitle">
@@ -718,9 +720,9 @@
       </div>
       <nav class="footer-nav" aria-label="Fußzeilen-Navigation">
         <a href="#werkzeug">Werkzeug</a>
+        <a href="#knacken">25 Möglichkeiten</a>
         <a href="#prinzip">Prinzip</a>
         <a href="#mathematik">Mathematik</a>
-        <a href="#knacken">Knacken</a>
         <a href="#geschichte">Geschichte</a>
         <a href="#glossar">Glossar</a>
         <a href="#projekt">Projekt</a>
