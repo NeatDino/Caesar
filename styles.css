@@ -481,10 +481,21 @@ h2 {
 
 .hero-lede {
   max-width: 550px;
-  margin: 30px 0 36px;
+  margin: 30px 0 16px;
   color: var(--muted);
   font-size: 16px;
   line-height: 1.8;
+}
+
+.hero-example {
+  margin-bottom: 22px;
+  font-size: 15px;
+}
+
+.hero-example code,
+.practice-card code {
+  color: var(--gold-bright);
+  font-family: var(--font-mono);
 }
 
 .hero-actions {
@@ -703,7 +714,7 @@ h2 {
 
 .letter-row {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 7px;
 }
 
@@ -816,6 +827,69 @@ h2 {
 /* =========================================================
    Sections
    ========================================================= */
+
+.page-outline,
+.practice-card {
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid var(--line-strong);
+  border-radius: 17px;
+  background: linear-gradient(135deg, var(--gold-dim), transparent 70%), var(--bg-soft);
+}
+
+.page-outline h2,
+.practice-card h3 {
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
+  line-height: 1.2;
+}
+
+.page-outline p,
+.practice-card p:not(.eyebrow) {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-outline ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.page-outline a {
+  display: block;
+  padding: 6px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.page-outline a:hover {
+  border-color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.practice-card {
+  margin-top: 32px;
+}
+
+.practice-card details {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.practice-card summary {
+  width: fit-content;
+  padding-block: 4px;
+  color: var(--gold-bright);
+  cursor: pointer;
+}
+
+.practice-card summary:hover {
+  text-decoration: underline;
+}
 
 .section {
   padding-top: 104px;
