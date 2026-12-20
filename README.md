@@ -17,7 +17,7 @@ python3 -m http.server 8000
 1. **Werkzeug** – Live ver- und entschlüsseln mit Schlüssel 1–25, Buchstaben-Zuordnung und Beispielen.
 2. **Prinzip** – Funktionsweise der Verschiebung und der Gedanke des Buchstabenkreises.
 3. **Mathematik** – Schreibweise mit Modulo (`E(x) = (x + k) mod 26`), Erklärung von A = 0 bis Z = 25 und ein durchgerechnetes Beispiel (`HALLO → KDOOR`).
-4. **Bewertung** – Stärken und Schwächen der Chiffre sowie eine Vergleichstabelle mit Vigenère und AES-256.
+4. **Bewertung** – Stärken und Schwächen der Chiffre.
 5. **Knacken** – Brute-Force-Codeknacker mit allen 25 Schlüsseln und ein Abschnitt zur Häufigkeitsanalyse inklusive Balkendiagramm zur deutschen Buchstabenhäufigkeit.
 6. **Geschichte** – Sueton-Zitat, Hintergründe und eine Zeitleiste von Caesar bis AES.
 7. **Glossar** – zehn zentrale Begriffe der Kryptografie, kurz erklärt. Gepunktet unterstrichene Begriffe im Text öffnen die passende Definition als Pop-up.
@@ -31,7 +31,7 @@ python3 -m http.server 8000
 - **Buchstaben-Zuordnung:** Zeigt für alle 26 Buchstaben, wie verschoben wird – passend zum aktuellen Modus.
 - **Codeknacker:** Probiert alle 25 Schlüssel gleichzeitig aus. Ein Klick auf eine Zeile übernimmt den Schlüssel und entschlüsselt den Text.
 - **Lerninhalte:** Erklärtexte, Formeln, Tabellen, Zeitleiste, Häufigkeitsdiagramm und Glossar – passend für ein Schulprojekt.
-- **Responsive Design:** Eigene mobile Navigation, gestapelte Bedienelemente, horizontal scrollbare Vergleichstabelle und angepasste Schriftgrößen.
+- **Responsive Design:** Eigene mobile Navigation, gestapelte Bedienelemente und angepasste Schriftgrößen.
 - **Barrierefreiheit:** Skip-Link, Fokus-Stile, beschriftete Bedienelemente, `aria-pressed`, `aria-current`, Statusmeldungen für Screenreader und Unterstützung für `prefers-reduced-motion`.
 
 ## Hinweise

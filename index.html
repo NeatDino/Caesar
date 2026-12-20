@@ -444,50 +444,6 @@
           </ul>
         </article>
       </div>
-
-      <div class="comparison">
-        <div class="comparison-head">
-          <h3>Einordnung: Caesar, Vigenère und AES</h3>
-          <p>Die Tabelle zeigt, warum die Größe des Schlüsselraums über die Sicherheit entscheidet.</p>
-        </div>
-        <div class="table-scroll" role="region" aria-label="Vergleichstabelle: Caesar, Vigenère und AES" tabindex="0">
-          <table class="comparison-table">
-            <thead>
-              <tr>
-                <th scope="col">Verfahren</th>
-                <th scope="col">Schlüsselraum</th>
-                <th scope="col">Sicherheit heute</th>
-                <th scope="col">Prinzip</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Caesar-Chiffre</strong></td>
-                <td>25</td>
-                <td><span class="security-level is-low">sehr gering</span></td>
-                <td>monoalphabetische Verschiebung</td>
-              </tr>
-              <tr>
-                <td><strong>Vigenère-Chiffre</strong></td>
-                <td>26<sup>n</sup> (n = Schlüssellänge)</td>
-                <td><span class="security-level is-medium">historisch, heute unsicher</span></td>
-                <td>mehrere verschobene Alphabete</td>
-              </tr>
-              <tr>
-                <td><strong>AES-256</strong></td>
-                <td>2<sup>256</sup></td>
-                <td><span class="security-level is-high">sehr hoch</span></td>
-                <td>moderne Blockchiffre</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="comparison-note">
-          <strong>Wichtig:</strong> Die Einordnung ist vereinfacht. Vigenère ist nicht automatisch sicher,
-          nur weil der Schlüsselraum größer ist – auch hier gibt es Angriffe. AES-256 gilt nach heutigem
-          Stand als sicher, wenn es korrekt eingesetzt wird.
-        </p>
-      </div>
     </section>
 
     <section class="section container" id="haeufigkeitsanalyse" aria-labelledby="analysisTitle">
