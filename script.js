@@ -417,12 +417,22 @@
   elements.swapBtn.addEventListener("click", swapText);
 
   elements.exampleButtons.forEach((button) => {
-    button.addEventListener("click", () => {
+    button.addEventListener("click", (event) => {
+      const jumpsToTool = button.matches("a[href='#werkzeug']");
+      if (jumpsToTool && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)) return;
+      if (jumpsToTool) event.preventDefault();
+
       elements.input.value = button.dataset.example || "";
       state.mode = "encode";
       state.shift = 3;
       render();
-      elements.input.focus();
+      elements.input.focus({ preventScroll: jumpsToTool });
+      if (jumpsToTool) {
+        elements.toolSection.scrollIntoView({
+          behavior: prefersReducedMotion ? "auto" : "smooth",
+          block: "start"
+        });
+      }
       showToast("Beispiel geladen – Schlüssel 3.");
     });
   });

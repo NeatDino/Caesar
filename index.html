@@ -51,12 +51,13 @@
           Die Caesar-Chiffre verwandelt jeden Buchstaben in einen anderen – mit nur einer Zahl als Schlüssel.
           Schreibe eine Nachricht, wähle deine Verschiebung und sieh zu, wie daraus Geheimschrift wird.
         </p>
+        <p class="hero-example">Mit Schlüssel 3 wird aus <code>HALLO</code> → <code>KDOOR</code>.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#werkzeug">
-            Jetzt ausprobieren
+          <a class="btn btn-primary" href="#werkzeug" data-example="HALLO">
+            Beispiel ausprobieren
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <a class="btn btn-ghost" href="#prinzip">So funktioniert es</a>
+          <a class="btn btn-ghost" href="#prinzip">Prinzip verstehen</a>
         </div>
         <ul class="hero-facts" aria-label="Auf einen Blick">
           <li><strong>26</strong><span>Buchstaben</span></li>
@@ -79,7 +80,7 @@
           <div class="preview-group">
             <span class="preview-caption">Klartext</span>
             <div class="letter-row">
-              <span>C</span><span>A</span><span>E</span><span>S</span><span>A</span><span>R</span>
+              <span>H</span><span>A</span><span>L</span><span>L</span><span>O</span>
             </div>
           </div>
 
@@ -92,7 +93,7 @@
           <div class="preview-group">
             <span class="preview-caption is-gold">Geheimtext</span>
             <div class="letter-row letter-row-cipher">
-              <span>F</span><span>D</span><span>H</span><span>V</span><span>D</span><span>U</span>
+              <span>K</span><span>D</span><span>O</span><span>O</span><span>R</span>
             </div>
           </div>
 
@@ -109,6 +110,22 @@
         </div>
       </div>
     </section>
+
+    <nav class="container page-outline" aria-labelledby="pageOutlineTitle">
+      <h2 id="pageOutlineTitle">Auf dieser Seite</h2>
+      <p>Gepunktet unterstrichene Begriffe öffnen eine Definition aus dem Glossar.</p>
+      <ul>
+        <li><a href="#werkzeug">Werkzeug</a></li>
+        <li><a href="#prinzip">Prinzip</a></li>
+        <li><a href="#uebung">Übung</a></li>
+        <li><a href="#mathematik">Mathematik</a></li>
+        <li><a href="#bewertung">Bewertung</a></li>
+        <li><a href="#knacken">Knacken</a></li>
+        <li><a href="#geschichte">Geschichte</a></li>
+        <li><a href="#glossar">Glossar</a></li>
+        <li><a href="#projekt">Projekt &amp; Quellen</a></li>
+      </ul>
+    </nav>
 
     <section class="section container" id="werkzeug" aria-labelledby="toolTitle">
       <div class="section-head">
@@ -255,11 +272,21 @@
             <div class="step-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M6 4h9l4 4v12H6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15 4v4h4M9 13h7M9 16.5h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
             </div>
-            <h3>Geheimtext teilen</h3>
-            <p>Kopiere das Ergebnis. Nur wer denselben Schlüssel kennt, kann die Botschaft wieder lesen.</p>
+            <h3>Geheimtext zurückverwandeln</h3>
+            <p>Mit dem Schlüssel kannst du die Nachricht zurückverwandeln. Für echte Geheimnisse eignet sich das Verfahren nicht.</p>
           </article>
         </div>
       </div>
+      <aside class="practice-card" id="uebung" aria-labelledby="practiceTitle">
+        <p class="eyebrow">Zum Mitmachen</p>
+        <h3 id="practiceTitle">Was wird aus ZEBRA?</h3>
+        <p>Verschiebe jeden Buchstaben um drei Stellen nach vorn. Schreib das Ergebnis auf und vergleiche es dann mit der Lösung.</p>
+        <details>
+          <summary>Lösung anzeigen</summary>
+          <p>Aus <code>ZEBRA</code> wird <code>CHEUD</code>: Z → C, E → H, B → E, R → U und A → D.</p>
+          <p>Bei Z beginnt das Alphabet wieder von vorn: Der erste Schritt führt zu A, der zweite zu B, der dritte zu C.</p>
+        </details>
+      </aside>
     </section>
 
 
@@ -516,9 +543,9 @@
       <div class="history-grid">
         <figure class="history-quote">
           <span class="quote-mark" aria-hidden="true">“</span>
-          <blockquote>„Caesar verschob die Buchstaben des Alphabets so, dass kein Wort gelesen werden konnte.“</blockquote>
-          <figcaption>Sueton, <cite>De vita Caesarum</cite></figcaption>
-          <span class="history-year">50 v. Chr.</span>
+          <blockquote>Caesar ersetzte Buchstaben in vertraulichen Briefen durch andere, um den Inhalt zu verbergen.</blockquote>
+          <figcaption>Sinngemäß nach Sueton, <cite>Divus Iulius</cite> 56</figcaption>
+          <span class="history-year">1. Jh. v. Chr.</span>
         </figure>
 
         <div class="history-copy">
@@ -526,12 +553,11 @@
           <h2 id="historyTitle">Ein Feldherr,<br><em>ein Geheimnis.</em></h2>
           <p>
             Gaius Julius Caesar nutzte diese einfache Verschiebung für vertrauliche Briefe.
-            Der römische Geschichtsschreiber Sueton berichtet, Caesar habe dafür stets drei Stellen gewählt – heute der klassische Caesar-Schlüssel.
+            Der römische Geschichtsschreiber Sueton beschreibt eine Verschiebung um drei Stellen – heute der klassische Caesar-Schlüssel.
           </p>
           <p>
-            Für seine Zeit war das wirkungsvoll: Die meisten Empfänger konnten die verschobenen Buchstaben
-            nicht ohne Weiteres lesen. Heute ist die Methode vor allem ein elegantes Beispiel dafür,
-            wie Verschlüsselung grundsätzlich funktioniert.
+            Die Verschiebung sollte verhindern, dass Unbeteiligte den Inhalt auf den ersten Blick verstehen.
+            Heute zeigt das Beispiel vor allem, wie Verschlüsselung grundsätzlich funktioniert.
           </p>
           <p>
             Ganz neu war die Idee nicht: Schon früher wurden Buchstaben ersetzt oder verschoben.
@@ -540,10 +566,9 @@
             mussten – ein Prinzip, das bis heute gilt.
           </p>
           <p>
-            Mit der Entwicklung leistungsfähiger Computer wurde klar, wie verletzlich einfache
-            Verschiebungen sind. Heute dient die Caesar-Chiffre vor allem als Einstieg in die
-            Kryptografie: Sie zeigt anschaulich, was ein Schlüssel ist, wie Verschlüsselung funktioniert
-            und warum die Größe des Schlüsselraums über die Sicherheit entscheidet.
+            Heute dient die Caesar-Chiffre vor allem als Einstieg in die Kryptografie: Sie zeigt, was
+            ein Schlüssel ist und warum die Anzahl möglicher Schlüssel für die Sicherheit wichtig ist,
+            sie aber nicht allein bestimmt.
           </p>
 
           <aside class="warning-card">
