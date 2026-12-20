@@ -27,7 +27,7 @@ python3 -m http.server 8000
 - **Live ver- und entschlüsseln:** Jede Eingabe wird sofort umgerechnet.
 - **Schlüssel 1–25:** Slider, Plus/Minus-Stepper, Schnellauswahl (Caesar 3, 7, ROT13) und Tastaturbedienung.
 - **Kopieren, Tauschen, Leeren:** Ergebnis in die Zwischenablage kopieren, Ein- und Ausgabe tauschen oder die Eingabe leeren.
-- **Beispiele:** Lateinischer Klassiker, deutscher Beispielsatz und ein Beispiel-Geheimtext.
+- **Beispiele:** `HALLO` lässt sich über „Beispiel ausprobieren“ laden. Ein Beispiel-Geheimtext steht im Abschnitt „25 Möglichkeiten“ bereit.
 - **Buchstaben-Zuordnung:** Zeigt für alle 26 Buchstaben, wie verschoben wird – passend zum aktuellen Modus.
 - **Codeknacker:** Probiert alle 25 Schlüssel gleichzeitig aus. Ein Klick auf eine Zeile übernimmt den Schlüssel und entschlüsselt den Text.
 - **Lerninhalte:** Erklärtexte, Formeln, Tabellen, Zeitleiste, Häufigkeitsdiagramm und Glossar – passend für ein Schulprojekt.

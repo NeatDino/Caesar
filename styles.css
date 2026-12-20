@@ -1280,30 +1280,6 @@ h2 {
   line-height: 1.5;
 }
 
-.example-chips {
-  display: flex;
-  gap: 5px;
-  flex-shrink: 0;
-}
-
-.example-chips button {
-  padding: 3px 8px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--muted);
-  font-family: var(--font-mono);
-  font-size: 8px;
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
-
-.example-chips button:hover {
-  border-color: rgba(225, 173, 91, 0.4);
-  color: var(--gold-bright);
-}
-
 .live-badge {
   display: inline-flex;
   align-items: center;
