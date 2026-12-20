@@ -4,7 +4,8 @@
 
 - Use Git for all changes. Run `git status --short --branch` before editing, review your diff before committing, and leave unrelated changes untouched.
 - Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): description`. The scope is optional. Examples: `feat: add a practice exercise`, `fix: improve mobile navigation`, and `docs: update project instructions`.
-- Push verified commits to `origin/main` with `git push origin main` when deployment is needed or the user requests it. Never force-push. If a push is rejected, inspect the remote changes before proceeding.
+- For every new feature, create a feature branch, push it to `origin`, and open a pull request targeting `main`. Do not push feature changes directly to `main`.
+- For changes outside the feature workflow, push verified commits to `origin/main` when deployment is needed or the user requests it. Never force-push. If a push is rejected, inspect the remote changes before proceeding.
 
 ## GitHub Pages
 
