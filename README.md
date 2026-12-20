@@ -20,7 +20,7 @@ python3 -m http.server 8000
 4. **Bewertung** – Stärken und Schwächen der Chiffre.
 5. **Knacken** – Brute-Force-Codeknacker mit allen 25 Schlüsseln und ein Abschnitt zur Häufigkeitsanalyse inklusive Balkendiagramm zur deutschen Buchstabenhäufigkeit.
 6. **Geschichte** – Sueton-Zitat, Hintergründe und eine Zeitleiste von Caesar bis AES.
-7. **Glossar** – zehn zentrale Begriffe der Kryptografie, kurz erklärt. Gepunktet unterstrichene Begriffe im Text öffnen die passende Definition als Pop-up.
+7. **Glossar** – zentrale Begriffe der Kryptografie, kurz erklärt. Gepunktet unterstrichene Begriffe im Text öffnen die passende Definition als Pop-up.
 
 ## Funktionen
 
