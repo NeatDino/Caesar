@@ -20,7 +20,7 @@ python3 -m http.server 8000
 4. **Bewertung** – Stärken und Schwächen der Chiffre sowie eine Vergleichstabelle mit Vigenère und AES-256.
 5. **Knacken** – Brute-Force-Codeknacker mit allen 25 Schlüsseln und ein Abschnitt zur Häufigkeitsanalyse inklusive Balkendiagramm zur deutschen Buchstabenhäufigkeit.
 6. **Geschichte** – Sueton-Zitat, Hintergründe und eine Zeitleiste von Caesar bis AES.
-7. **Glossar** – zehn zentrale Begriffe der Kryptografie, kurz erklärt.
+7. **Glossar** – zehn zentrale Begriffe der Kryptografie, kurz erklärt. Gepunktet unterstrichene Begriffe im Text öffnen die passende Definition als Pop-up.
 8. **Schulprojekt** – Erklärung der Umsetzung, Lernziele und Quellen zum Weiterlesen.
 
 ## Funktionen
@@ -49,3 +49,4 @@ python3 -m http.server 8000
 | `index.html` | Semantische Struktur und alle Lerninhalte |
 | `styles.css` | Design, Layout, Animationen und responsive Regeln |
 | `script.js` | Verschlüsselungslogik, Interaktionen, Navigation und Codeknacker |
+| `glossary.js` | Glossarbegriffe im Text erkennen und Definitionen anzeigen |

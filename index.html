@@ -601,16 +601,16 @@
       </div>
 
       <dl class="glossary-grid">
-        <div class="glossary-item"><dt>Klartext</dt><dd>Die unverschlüsselte Ausgangsnachricht, die gelesen werden kann.</dd></div>
-        <div class="glossary-item"><dt>Geheimtext</dt><dd>Das Ergebnis der Verschlüsselung. Ohne den passenden Schlüssel ist er nicht lesbar.</dd></div>
-        <div class="glossary-item"><dt>Chiffre</dt><dd>Ein Verfahren, mit dem Klartext in Geheimtext umgewandelt wird.</dd></div>
-        <div class="glossary-item"><dt>Schlüssel</dt><dd>Die Zahl von 1 bis 25, die bei Caesar angibt, um wie viele Stellen verschoben wird.</dd></div>
-        <div class="glossary-item"><dt>Verschiebung</dt><dd>Die Anzahl der Schritte, um die jeder Buchstabe im Alphabet weiterrückt.</dd></div>
-        <div class="glossary-item"><dt>Monoalphabetische Substitution</dt><dd>Jeder Klartextbuchstabe wird immer durch denselben Geheimtextbuchstaben ersetzt. Caesar ist ein Beispiel dafür.</dd></div>
-        <div class="glossary-item"><dt>Kryptoanalyse</dt><dd>Die Wissenschaft vom Entschlüsseln von Nachrichten ohne den geheimen Schlüssel.</dd></div>
-        <div class="glossary-item"><dt>Häufigkeitsanalyse</dt><dd>Ein Verfahren, das die unterschiedliche Häufigkeit von Buchstaben zum Entschlüsseln nutzt.</dd></div>
-        <div class="glossary-item"><dt>Modulo</dt><dd>Der Rest bei einer Division. 28 mod 26 ergibt zum Beispiel 2.</dd></div>
-        <div class="glossary-item"><dt>ROT13</dt><dd>Eine Caesar-Verschlüsselung mit dem Schlüssel 13. Zweimal angewendet ergibt sie wieder den Klartext.</dd></div>
+        <div class="glossary-item" id="glossar-klartext"><dt>Klartext</dt><dd>Die unverschlüsselte Ausgangsnachricht, die gelesen werden kann.</dd></div>
+        <div class="glossary-item" id="glossar-geheimtext" data-aliases="Geheimtexte,Geheimtextes"><dt>Geheimtext</dt><dd>Das Ergebnis der Verschlüsselung. Ohne den passenden Schlüssel ist er nicht lesbar.</dd></div>
+        <div class="glossary-item" id="glossar-chiffre" data-aliases="Chiffren,Caesar-Chiffre,Vigenère-Chiffre"><dt>Chiffre</dt><dd>Ein Verfahren, mit dem Klartext in Geheimtext umgewandelt wird.</dd></div>
+        <div class="glossary-item" id="glossar-schluessel" data-aliases="Schlüssels,Schlüsseln"><dt>Schlüssel</dt><dd>Die Zahl von 1 bis 25, die bei Caesar angibt, um wie viele Stellen verschoben wird.</dd></div>
+        <div class="glossary-item" id="glossar-verschiebung" data-aliases="Verschiebungen"><dt>Verschiebung</dt><dd>Die Anzahl der Schritte, um die jeder Buchstabe im Alphabet weiterrückt.</dd></div>
+        <div class="glossary-item" id="glossar-substitution" data-aliases="monoalphabetischen Substitution,monoalphabetische Substitutionen,monoalphabetischen Substitutionen"><dt>Monoalphabetische Substitution</dt><dd>Jeder Klartextbuchstabe wird immer durch denselben Geheimtextbuchstaben ersetzt. Caesar ist ein Beispiel dafür.</dd></div>
+        <div class="glossary-item" id="glossar-kryptoanalyse"><dt>Kryptoanalyse</dt><dd>Die Wissenschaft vom Entschlüsseln von Nachrichten ohne den geheimen Schlüssel.</dd></div>
+        <div class="glossary-item" id="glossar-haeufigkeitsanalyse"><dt>Häufigkeitsanalyse</dt><dd>Ein Verfahren, das die unterschiedliche Häufigkeit von Buchstaben zum Entschlüsseln nutzt.</dd></div>
+        <div class="glossary-item" id="glossar-modulo" data-aliases="Modulo-Operator"><dt>Modulo</dt><dd>Der Rest bei einer Division. 28 mod 26 ergibt zum Beispiel 2.</dd></div>
+        <div class="glossary-item" id="glossar-rot13"><dt>ROT13</dt><dd>Eine Caesar-Verschlüsselung mit dem Schlüssel 13. Zweimal angewendet ergibt sie wieder den Klartext.</dd></div>
       </dl>
     </section>
 
@@ -706,6 +706,16 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <dialog class="glossary-dialog" id="glossaryDialog" aria-labelledby="glossaryTerm" aria-describedby="glossaryDefinition">
+    <p class="eyebrow">Aus dem Glossar</p>
+    <h2 id="glossaryTerm"></h2>
+    <p id="glossaryDefinition" class="glossary-definition"></p>
+    <form method="dialog">
+      <button class="btn btn-outline" type="submit" autofocus>Schließen</button>
+    </form>
+  </dialog>
+
   <script src="script.js"></script>
+  <script src="glossary.js"></script>
 </body>
 </html>
