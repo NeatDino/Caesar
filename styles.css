@@ -896,6 +896,14 @@ h2 {
   padding-bottom: 104px;
 }
 
+.section.tool-section {
+  padding-bottom: clamp(24px, 4vw, 48px);
+}
+
+.section.tool-results {
+  padding-top: 0;
+}
+
 .section-head {
   display: flex;
   align-items: flex-end;
@@ -2631,7 +2639,6 @@ h2 {
   grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
   align-items: center;
   gap: 42px;
-  margin-top: 30px;
   padding: 30px;
   border: 1px solid var(--line);
   border-radius: 20px;
@@ -2640,7 +2647,7 @@ h2 {
     linear-gradient(150deg, rgba(19, 30, 40, 0.75), rgba(9, 15, 21, 0.7));
 }
 
-.analysis-copy h3 {
+.analysis-copy h2 {
   max-width: 540px;
   font-size: clamp(1.55rem, 2.4vw, 2rem);
   letter-spacing: -0.025em;
